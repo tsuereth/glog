@@ -4775,7 +4775,7 @@
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Planet Puzzle League"
   },
-  "Plants vs. Zombies (Android, iOS, Mac, Nintendo DSi, PC, PS3, Vita, Win Phone, X360)": {
+  "Plants vs. Zombies": {
     "igdbEntityId": 1277,
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Plants vs. Zombies",
@@ -4790,7 +4790,8 @@
       "Win Phone",
       "X360"
     ],
-    "nameAppendReleasePlatforms": true
+    "nameAppendReleasePlatforms": true,
+    "nameOverride": "Plants vs. Zombies"
   },
   "Pocket Kingdom": {
     "igdbEntityId": 32991,
