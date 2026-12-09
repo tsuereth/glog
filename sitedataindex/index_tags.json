@@ -792,6 +792,13 @@
       "igdbMetadataName": "Arika"
     }
   ],
+  "Ark": [
+    {
+      "igdbEntityId": 5352,
+      "igdbEntityType": "IgdbCollection",
+      "igdbMetadataName": "Ark"
+    }
+  ],
   "Arkane Austin": [
     {
       "igdbEntityId": 35055,
@@ -5033,6 +5040,13 @@
       "igdbEntityId": 6103,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "GRIP Entertainment"
+    }
+  ],
+  "Grove Street Games": [
+    {
+      "igdbEntityId": 39120,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Grove Street Games"
     }
   ],
   "Grow Home": [
@@ -11715,6 +11729,13 @@
       "igdbEntityId": 18188,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "studio wasp"
+    }
+  ],
+  "Studio Wildcard": [
+    {
+      "igdbEntityId": 5750,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Studio Wildcard"
     }
   ],
   "Subset Games": [
