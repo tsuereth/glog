@@ -4778,7 +4778,20 @@
   "Plants vs. Zombies": {
     "igdbEntityId": 1277,
     "igdbEntityType": "IgdbGame",
-    "igdbGameName": "Plants vs. Zombies"
+    "igdbGameName": "Plants vs. Zombies",
+    "igdbGameReleasePlatformNames": [
+      "Android",
+      "iOS",
+      "Mac",
+      "Nintendo DSi",
+      "PC",
+      "PS3",
+      "Vita",
+      "Win Phone",
+      "X360"
+    ],
+    "nameAppendReleasePlatforms": true,
+    "nameOverride": "Plants vs. Zombies"
   },
   "Pocket Kingdom": {
     "igdbEntityId": 32991,

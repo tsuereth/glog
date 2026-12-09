@@ -567,11 +567,11 @@
       "igdbMetadataName": "Alien Syndrome"
     }
   ],
-  "Alientrap Games Inc": [
+  "Alientrap": [
     {
-      "igdbEntityId": 1434,
+      "igdbEntityId": 59823,
       "igdbEntityType": "IgdbCompany",
-      "igdbMetadataName": "Alientrap Games Inc"
+      "igdbMetadataName": "Alientrap"
     }
   ],
   "Alkemi": [
@@ -3347,6 +3347,13 @@
       "igdbMetadataName": "Disney Interactive Studios"
     }
   ],
+  "Dispatch": [
+    {
+      "igdbEntityId": 16164,
+      "igdbEntityType": "IgdbCollection",
+      "igdbMetadataName": "Dispatch"
+    }
+  ],
   "Distractionware": [
     {
       "igdbEntityId": 1061,
@@ -5789,6 +5796,13 @@
       "igdbEntityId": 3039,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "Indietopia Games"
+    }
+  ],
+  "InfiniPicross": [
+    {
+      "igdbEntityId": 16203,
+      "igdbEntityType": "IgdbCollection",
+      "igdbMetadataName": "InfiniPicross"
     }
   ],
   "Infinite Interactive": [
