@@ -4,7 +4,6 @@ permalink = "/backlog"
 
 # Games I Will Play One Day, Maybe
 
-* <game:007 First Light> (<platform:PC>)
 * <game:The Blood of Dawnwalker> (<platform:PC>)
 * <game:Borderlands 4> (<platform:PC>)
 * <game:Castlevania: Belmont's Curse> (<platform:PC>)
@@ -28,7 +27,6 @@ permalink = "/backlog"
 * <game:Marvel's Spider-Man 2> (<platform:PC>)
 * <game:Marvel's Spider-Man Remastered> (<platform:PC>)
 * <game:Marvel's Spider-Man: Miles Morales> (<platform:PC>)
-* <game:Metroid Dread> (<platform:Switch>)
 * <game:Metroid Prime Remastered> (<platform:Switch>)
 * <game:Oxenfree II: Lost Signals> (<platform:PC>)
 * <game:Paper Mario: The Thousand-Year Door (2024)> (<platform:Switch>)

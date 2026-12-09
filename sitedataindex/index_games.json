@@ -275,6 +275,11 @@
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Ara: History Untold"
   },
+  "Ark: Survival Ascended": {
+    "igdbEntityId": 250509,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Ark: Survival Ascended"
+  },
   "Assassin's Creed": {
     "igdbEntityId": 128,
     "igdbEntityType": "IgdbGame",
