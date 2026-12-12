@@ -83,6 +83,11 @@
     "igdbGameName": "Ace Attorney Investigations: Miles Edgeworth",
     "nameAppendReleaseYear": true
   },
+  "Ace Attorney: Next Chapter": {
+    "igdbEntityId": 434494,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Ace Attorney: Next Chapter"
+  },
   "Advance Wars": {
     "igdbEntityId": 1691,
     "igdbEntityType": "IgdbGame",
