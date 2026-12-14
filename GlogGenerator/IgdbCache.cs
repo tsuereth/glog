@@ -41,7 +41,13 @@ namespace GlogGenerator
 
         private Dictionary<int, IgdbPlayerPerspective> playerPerspectivesById = new Dictionary<int, IgdbPlayerPerspective>();
 
+        private Dictionary<int, IgdbReleaseDate> releaseDatesById = new Dictionary<int, IgdbReleaseDate>();
+
+        private Dictionary<int, IgdbReleaseDateStatus> releaseDateStatusesById = new Dictionary<int, IgdbReleaseDateStatus>();
+
         private Dictionary<int, IgdbTheme> themesById = new Dictionary<int, IgdbTheme>();
+
+        private Dictionary<int, int> gamesFirstReleaseDateId = new Dictionary<int, int>();
 
         private Dictionary<int, HashSet<int>> gamesParentGameIds = new Dictionary<int, HashSet<int>>();
 
@@ -103,6 +109,14 @@ namespace GlogGenerator
             else if (entityType == typeof(IgdbPlayerPerspective))
             {
                 entitiesById = this.playerPerspectivesById as Dictionary<int, T>;
+            }
+            else if (entityType == typeof(IgdbReleaseDate))
+            {
+                entitiesById = this.releaseDatesById as Dictionary<int, T>;
+            }
+            else if (entityType == typeof(IgdbReleaseDateStatus))
+            {
+                entitiesById = this.releaseDateStatusesById as Dictionary<int, T>;
             }
             else if (entityType == typeof(IgdbTheme))
             {
@@ -251,6 +265,26 @@ namespace GlogGenerator
             return null;
         }
 
+        public IgdbReleaseDate GetReleaseDate(int id)
+        {
+            if (this.releaseDatesById.TryGetValue(id, out var result))
+            {
+                return result;
+            }
+
+            return null;
+        }
+
+        public IgdbReleaseDateStatus GetReleaseDateStatus(int id)
+        {
+            if (this.releaseDateStatusesById.TryGetValue(id, out var result))
+            {
+                return result;
+            }
+
+            return null;
+        }
+
         public IgdbTheme GetTheme(int id)
         {
             if (this.themesById.TryGetValue(id, out var result))
@@ -276,6 +310,44 @@ namespace GlogGenerator
             allMetadata.AddRange(this.themesById.Values);
 
             return allMetadata;
+        }
+
+        public IgdbReleaseDate GetGameFirstReleaseDate(int gameId)
+        {
+            if (this.gamesFirstReleaseDateId.TryGetValue(gameId, out var releaseDateId))
+            {
+                if (!this.releaseDatesById.TryGetValue(releaseDateId, out var firstReleaseDate))
+                {
+                    throw new ArgumentException($"No IgdbReleaseDate found with ID {releaseDateId}");
+                }
+
+                return firstReleaseDate;
+            }
+
+            return null;
+        }
+
+        public bool GetGameIsPreRelease(int gameId)
+        {
+            var firstReleaseDate = this.GetGameFirstReleaseDate(gameId);
+            if (firstReleaseDate == null || !firstReleaseDate.IsDateValid())
+            {
+                // No first-release date => is pre-release.
+                return true;
+            }
+
+            if (firstReleaseDate.StatusId == IgdbReleaseDateStatus.IdNotFound)
+            {
+                // First-release date has no detailed status => is NOT pre-release.
+                return false;
+            }
+
+            if (!this.releaseDateStatusesById.TryGetValue(firstReleaseDate.StatusId, out var firstReleaseDateStatus))
+            {
+                throw new ArgumentException($"No IgdbReleaseDateStatus found with ID {firstReleaseDate.StatusId}");
+            }
+
+            return firstReleaseDateStatus.IsPreRelease();
         }
 
         public IEnumerable<int> GetParentGameIds(int gameId)
@@ -343,8 +415,9 @@ namespace GlogGenerator
             }
         }
 
-        private void RebuildAssociatedGamesIndexes()
+        private void RebuildIdReferenceIndexes()
         {
+            this.gamesFirstReleaseDateId.Clear();
             this.gamesParentGameIds.Clear();
             this.gamesOtherReleaseGameIds.Clear();
             this.gamesChildGameIds.Clear();
@@ -352,6 +425,28 @@ namespace GlogGenerator
 
             foreach (var game in this.gamesById.Values)
             {
+                // Build release date index data.
+
+                var firstReleaseDateTimestamp = game.FirstReleaseDateTimestamp;
+                if (firstReleaseDateTimestamp != 0)
+                {
+                    foreach (var releaseDateId in game.ReleaseDateIds)
+                    {
+                        if (!this.releaseDatesById.TryGetValue(releaseDateId, out var releaseDate))
+                        {
+                            throw new ArgumentException($"No IgdbReleaseDate found with ID {releaseDateId}");
+                        }
+
+                        if (releaseDate.DateTimestamp == firstReleaseDateTimestamp)
+                        {
+                            this.gamesFirstReleaseDateId.Add(game.Id, releaseDate.Id);
+                            break;
+                        }
+                    }
+                }
+
+                // Build related-game index data.
+
                 var gameIsBundle = this.GetGameType(game.GameTypeId)?.IsBundle() ?? false;
 
                 var parentGameIds = game.GetParentGameIds();
@@ -407,9 +502,11 @@ namespace GlogGenerator
             this.keywordsById = data.Keywords.ToDictionary(o => o.Id, o => o);
             this.platformsById = data.Platforms.ToDictionary(o => o.Id, o => o);
             this.playerPerspectivesById = data.PlayerPerspectives.ToDictionary(o => o.Id, o => o);
+            this.releaseDatesById = data.ReleaseDates.ToDictionary(o => o.Id, o => o);
+            this.releaseDateStatusesById = data.ReleaseDateStatuses.ToDictionary(o => o.Id, o => o);
             this.themesById = data.Themes.ToDictionary(o => o.Id, o => o);
 
-            this.RebuildAssociatedGamesIndexes();
+            this.RebuildIdReferenceIndexes();
         }
 
         private void RemoveEntityByIdInternal<T>(Dictionary<int, T> entitiesById, int id)
@@ -522,6 +619,8 @@ namespace GlogGenerator
             WriteEntityTypeToJsonFile(this.keywordsById.Values.OrderBy(o => o.Id), directoryPath, "keywords");
             WriteEntityTypeToJsonFile(this.platformsById.Values.OrderBy(o => o.Id), directoryPath, "platforms");
             WriteEntityTypeToJsonFile(this.playerPerspectivesById.Values.OrderBy(o => o.Id), directoryPath, "playerPerspectives");
+            WriteEntityTypeToJsonFile(this.releaseDatesById.Values.OrderBy(o => o.Id), directoryPath, "releaseDates");
+            WriteEntityTypeToJsonFile(this.releaseDateStatusesById.Values.OrderBy(o => o.Id), directoryPath, "releaseDateStatuses");
             WriteEntityTypeToJsonFile(this.themesById.Values.OrderBy(o => o.Id), directoryPath, "themes");
         }
 
@@ -574,9 +673,11 @@ namespace GlogGenerator
             cache.keywordsById = ReadEntityTypeFromJsonFile<IgdbKeyword>(directoryPath, "keywords").ToDictionary(o => o.Id, o => o) ?? new Dictionary<int, IgdbKeyword>();
             cache.platformsById = ReadEntityTypeFromJsonFile<IgdbPlatform>(directoryPath, "platforms").ToDictionary(o => o.Id, o => o) ?? new Dictionary<int, IgdbPlatform>();
             cache.playerPerspectivesById = ReadEntityTypeFromJsonFile<IgdbPlayerPerspective>(directoryPath, "playerPerspectives").ToDictionary(o => o.Id, o => o) ?? new Dictionary<int, IgdbPlayerPerspective>();
+            cache.releaseDatesById = ReadEntityTypeFromJsonFile<IgdbReleaseDate>(directoryPath, "releaseDates").ToDictionary(o => o.Id, o => o) ?? new Dictionary<int, IgdbReleaseDate>();
+            cache.releaseDateStatusesById = ReadEntityTypeFromJsonFile<IgdbReleaseDateStatus>(directoryPath, "releaseDateStatuses").ToDictionary(o => o.Id, o => o) ?? new Dictionary<int, IgdbReleaseDateStatus>();
             cache.themesById = ReadEntityTypeFromJsonFile<IgdbTheme>(directoryPath, "themes").ToDictionary(o => o.Id, o => o) ?? new Dictionary<int, IgdbTheme>();
 
-            cache.RebuildAssociatedGamesIndexes();
+            cache.RebuildIdReferenceIndexes();
 
             return cache;
         }

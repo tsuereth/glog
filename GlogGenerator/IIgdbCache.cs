@@ -39,9 +39,17 @@ namespace GlogGenerator
 
         public IgdbPlayerPerspective GetPlayerPerspective(int id);
 
+        public IgdbReleaseDate GetReleaseDate(int id);
+
+        public IgdbReleaseDateStatus GetReleaseDateStatus(int id);
+
         public IgdbTheme GetTheme(int id);
 
         public List<IgdbEntity> GetAllGameMetadata();
+
+        public IgdbReleaseDate GetGameFirstReleaseDate(int gameId);
+
+        public bool GetGameIsPreRelease(int gameId);
 
         public IEnumerable<int> GetParentGameIds(int gameId);
 

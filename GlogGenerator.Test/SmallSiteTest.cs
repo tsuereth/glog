@@ -14,6 +14,9 @@ namespace GlogGenerator.Test
     [TestClass]
     public class SmallSiteTest
     {
+        // For testing, pretend that our "build date" is some constant date.
+        private readonly DateTimeOffset BuildDate = DateTimeOffset.Parse("2026-12-14T20:00:00.0+00:00", CultureInfo.InvariantCulture);
+
         [TestMethod]
         public void TestBuildStaticSite()
         {
@@ -34,8 +37,7 @@ namespace GlogGenerator.Test
             var builder = new SiteBuilder(logger, configData);
             builder.SetBaseURL($"{hostOrigin}{pathPrefix}"); // TODO: ensure proper slash-usage between origin and path
 
-            // For testing, pretend that our "build date" is some constant date.
-            builder.SetBuildDate(DateTimeOffset.Parse("2025-12-09T17:00:00.0+00:00", CultureInfo.InvariantCulture));
+            builder.SetBuildDate(BuildDate);
 
             builder.LoadSiteDataIndexFiles();
             var loadedCache = builder.TryLoadIgdbCache();
@@ -92,8 +94,7 @@ namespace GlogGenerator.Test
             var builder = new SiteBuilder(logger, configData);
             builder.SetBaseURL($"{hostOrigin}{pathPrefix}"); // TODO: ensure proper slash-usage between origin and path
 
-            // For testing, pretend that our "build date" is some constant date.
-            builder.SetBuildDate(DateTimeOffset.Parse("2025-12-09T17:00:00.0+00:00", CultureInfo.InvariantCulture));
+            builder.SetBuildDate(BuildDate);
 
             builder.LoadSiteDataIndexFiles();
             var loadedCache = builder.TryLoadIgdbCache();
@@ -154,8 +155,7 @@ namespace GlogGenerator.Test
             var builder = new SiteBuilder(logger, configData);
             builder.SetBaseURL($"{hostOrigin}{pathPrefix}"); // TODO: ensure proper slash-usage between origin and path
 
-            // For testing, pretend that our "build date" is some constant date.
-            builder.SetBuildDate(DateTimeOffset.Parse("2025-12-09T17:00:00.0+00:00", CultureInfo.InvariantCulture));
+            builder.SetBuildDate(BuildDate);
 
             builder.LoadSiteDataIndexFiles();
             var loadedCache = builder.TryLoadIgdbCache();
