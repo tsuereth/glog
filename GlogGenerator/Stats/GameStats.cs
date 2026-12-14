@@ -10,9 +10,9 @@ namespace GlogGenerator.Stats
 
         public string Type { get; set; } = string.Empty;
 
-        public int? ReleaseYear { get; set; } = null;
+        public int? FullReleaseYear { get; set; } = null;
 
-        public int? YearsSinceRelease { get; set; } = null;
+        public int? YearsSinceFullRelease { get; set; } = null;
 
         public DateTimeOffset? FirstPosted { get; set; } = null;
 

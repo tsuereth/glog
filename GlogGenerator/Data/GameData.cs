@@ -249,10 +249,13 @@ namespace GlogGenerator.Data
 
             this.TryAddTagMetadataReferenceId<IgdbGameType>(igdbCache, igdbGame.GameTypeId);
 
-            var releaseDate = igdbGame.GetFirstReleaseDate();
-            if (releaseDate.HasValue)
+            if (!igdbCache.GetGameIsPreRelease(igdbGame.Id))
             {
-                this.ReleaseYear = releaseDate.Value.Year;
+                var releaseDate = igdbGame.GetFirstReleaseDate();
+                if (releaseDate.HasValue)
+                {
+                    this.ReleaseYear = releaseDate.Value.Year;
+                }
             }
 
             if (!string.IsNullOrEmpty(igdbGame.Url))

@@ -263,8 +263,8 @@ namespace GlogGenerator
                                         Title = postGameData.Title,
                                         Platform = postPlatformData.Abbreviation,
                                         Type = postGameData.GameType,
-                                        ReleaseYear = postGameData.ReleaseYear,
-                                        YearsSinceRelease = postGameData.ReleaseYear.HasValue ? reportPost.Date.Year - postGameData.ReleaseYear : null,
+                                        FullReleaseYear = postGameData.ReleaseYear,
+                                        YearsSinceFullRelease = (postGameData.ReleaseYear.HasValue && reportPost.Date.Year >= postGameData.ReleaseYear.Value) ? reportPost.Date.Year - postGameData.ReleaseYear : null,
                                         FirstPosted = reportPost.Date,
                                         LastPosted = reportPost.Date,
                                     };
@@ -273,7 +273,7 @@ namespace GlogGenerator
                                 if (reportPost.Date < statsByGameAndPlatform[gameAndPlatformKey].FirstPosted)
                                 {
                                     statsByGameAndPlatform[gameAndPlatformKey].FirstPosted = reportPost.Date;
-                                    statsByGameAndPlatform[gameAndPlatformKey].YearsSinceRelease = postGameData.ReleaseYear.HasValue ? reportPost.Date.Year - postGameData.ReleaseYear : null;
+                                    statsByGameAndPlatform[gameAndPlatformKey].YearsSinceFullRelease = (postGameData.ReleaseYear.HasValue && reportPost.Date.Year >= postGameData.ReleaseYear.Value) ? reportPost.Date.Year - postGameData.ReleaseYear : null;
                                 }
 
                                 if (reportPost.Date > statsByGameAndPlatform[gameAndPlatformKey].LastPosted)
