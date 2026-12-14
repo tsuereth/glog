@@ -36,6 +36,8 @@ namespace GlogGenerator.IgdbApi
             { typeof(IgdbKeyword), "keywords" },
             { typeof(IgdbPlatform), "platforms" },
             { typeof(IgdbPlayerPerspective), "player_perspectives" },
+            { typeof(IgdbReleaseDate), "release_dates" },
+            { typeof(IgdbReleaseDateStatus), "release_date_statuses" },
             { typeof(IgdbTheme), "themes" },
         };
 
@@ -292,6 +294,12 @@ namespace GlogGenerator.IgdbApi
 
             var playerPerspectiveIds = allData.Games.SelectMany(g => g.PlayerPerspectiveIds).Distinct().ToList();
             allData.PlayerPerspectives = await this.GetEntitiesAsync<IgdbPlayerPerspective>(playerPerspectiveIds);
+
+            var releaseDateIds = allData.Games.SelectMany(g => g.ReleaseDateIds).Distinct().ToList();
+            allData.ReleaseDates = await this.GetEntitiesAsync<IgdbReleaseDate>(releaseDateIds);
+
+            var releaseDateStatusIds = allData.ReleaseDates.Select(r => r.StatusId).Distinct().Where(i => i != IgdbReleaseDateStatus.IdNotFound).ToList();
+            allData.ReleaseDateStatuses = await this.GetEntitiesAsync<IgdbReleaseDateStatus>(releaseDateStatusIds);
 
             var themeIds = allData.Games.SelectMany(g => g.ThemeIds).Distinct().ToList();
             allData.Themes = await this.GetEntitiesAsync<IgdbTheme>(themeIds);
