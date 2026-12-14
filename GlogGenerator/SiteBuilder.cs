@@ -237,6 +237,7 @@ namespace GlogGenerator
             var reportPosts = this.siteDataIndex.GetPosts()
                 .Where(p => p.Date >= startDate && p.Date <= endDate)
                 .Where(p => p.IsInPlayingAGameCategory())
+                .OrderBy(p => p.Date)
                 .ToList();
 
             var statsByGameAndPlatform = new Dictionary<string, GameStats>();
