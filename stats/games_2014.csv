@@ -1,4 +1,4 @@
-Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,Numposts
+Title,Platform,Type,Fullreleaseyear,Yearssincefullrelease,Firstposted,Lastposted,Rating,Numposts
 "Saints Row IV: Enter the Dominatrix",PC,DLC,2013,1,2014-01-12T18:13:11.0000000-08:00,2014-01-12T18:13:11.0000000-08:00,Meh,1
 "Saints Row IV: How the Saints Save Christmas",PC,DLC,2013,1,2014-01-12T18:44:00.0000000-08:00,2014-01-12T18:44:00.0000000-08:00,Good,1
 "Super Mario 3D World",WiiU,Main Game,2013,1,2014-01-12T20:15:25.0000000-08:00,2014-01-12T20:15:25.0000000-08:00,Awesome,1
@@ -18,7 +18,7 @@ Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,
 "The Cave",PC,Main Game,2013,1,2014-04-26T15:13:45.0000000-07:00,2014-04-26T15:13:45.0000000-07:00,Meh,1
 "Sonic & All-Stars Racing Transformed",PC,Main Game,2012,2,2014-04-26T15:39:58.0000000-07:00,2014-04-26T15:39:58.0000000-07:00,Awful,1
 "Euro Truck Simulator 2",PC,Main Game,2012,2,2014-04-26T16:11:15.0000000-07:00,2014-04-26T16:11:15.0000000-07:00,N/A,1
-"Broforce",PC,Main Game,2015,-1,2014-04-26T19:04:26.0000000-07:00,2014-04-26T19:04:26.0000000-07:00,Good,1
+"Broforce",PC,Main Game,2015,N/A,2014-04-26T19:04:26.0000000-07:00,2014-04-26T19:04:26.0000000-07:00,Good,1
 "Diablo III",PC,Main Game,2012,2,2014-04-26T19:35:32.0000000-07:00,2014-04-26T19:35:32.0000000-07:00,Good,1
 "BioShock Infinite: Burial at Sea - Episode 2",PC,Episode,2014,0,2014-04-27T19:04:24.0000000-07:00,2014-04-27T19:04:24.0000000-07:00,Awesome,1
 "WildStar",PC,Main Game,2014,0,2014-05-11T12:13:31.0000000-07:00,2014-05-11T12:13:31.0000000-07:00,N/A,1
@@ -102,7 +102,7 @@ Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,
 "The Wonderful 101",WiiU,Main Game,2013,1,2014-10-27T20:26:05.0000000-07:00,2014-10-27T20:26:05.0000000-07:00,Good,1
 "Jazzpunk",PC,Main Game,2014,0,2014-11-02T14:49:12.0000000-08:00,2014-11-02T14:49:12.0000000-08:00,Meh,1
 "The Talos Principle",PC,Main Game,2014,0,2014-11-06T19:44:12.0000000-08:00,2014-11-06T19:44:12.0000000-08:00,N/A,1
-"Factorio",PC,Main Game,2020,-6,2014-11-09T20:07:15.0000000-08:00,2014-11-09T20:07:15.0000000-08:00,N/A,1
+"Factorio",PC,Main Game,2020,N/A,2014-11-09T20:07:15.0000000-08:00,2014-11-09T20:07:15.0000000-08:00,N/A,1
 "Drunken Robot Pornography",PC,Main Game,2014,0,2014-11-10T20:23:11.0000000-08:00,2014-11-10T20:23:11.0000000-08:00,Good,1
 "Professor Layton vs. Phoenix Wright: Ace Attorney",3DS,Main Game,2012,2,2014-11-13T18:21:47.0000000-08:00,2014-11-13T18:21:47.0000000-08:00,Good,1
 "World of Warcraft: Warlords of Draenor",PC,Expansion,2014,0,2014-12-18T21:19:41.0000000-08:00,2014-12-18T21:19:41.0000000-08:00,Meh,1

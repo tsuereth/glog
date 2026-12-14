@@ -1,4 +1,4 @@
-Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,Numposts
+Title,Platform,Type,Fullreleaseyear,Yearssincefullrelease,Firstposted,Lastposted,Rating,Numposts
 "Wolfenstein: The New Order",PC,Main Game,2014,2,2016-01-02T15:10:55.0000000-08:00,2016-01-02T15:10:55.0000000-08:00,Awesome,1
 "Her Story",PC,Main Game,2015,1,2016-01-03T10:22:11.0000000-08:00,2016-01-03T10:22:11.0000000-08:00,Good,1
 "Prelogate",PC,Main Game,2014,2,2016-01-04T23:17:04.0000000-08:00,2016-01-04T23:17:04.0000000-08:00,Meh,1
@@ -30,7 +30,7 @@ Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,
 "GemCraft - Chasing Shadows",PC,Main Game,2015,1,2016-08-14T16:31:07.0000000-07:00,2016-08-14T16:31:07.0000000-07:00,Meh,1
 "Pony Island",PC,Main Game,2016,0,2016-08-15T23:29:10.0000000-07:00,2016-08-15T23:29:10.0000000-07:00,Bad,1
 "Deus Ex: Mankind Divided",PC,Main Game,2016,0,2016-08-24T22:05:10.0000000-07:00,2016-09-25T09:46:28.0000000-07:00,Good,3
-"Monkey Wrench",Android,Main Game,,,2016-09-25T09:46:25.0000000-07:00,2016-12-27T23:36:07.0000000-08:00,Good,2
+"Monkey Wrench",Android,Main Game,N/A,N/A,2016-09-25T09:46:25.0000000-07:00,2016-12-27T23:36:07.0000000-08:00,Good,2
 "The Jackbox Party Pack 3",PC,Main Game,2016,0,2016-12-27T23:36:04.0000000-08:00,2016-12-27T23:36:04.0000000-08:00,Awesome,1
 "BioShock Remastered",PC,Remaster,2016,0,2016-12-27T23:36:05.0000000-08:00,2016-12-27T23:36:05.0000000-08:00,Good,1
 "LEGO Marvel's Avengers (3DS, Mac, PC, PS3, PS4, Vita, WiiU, X360, XONE)",PC,Main Game,2016,0,2016-12-27T23:36:06.0000000-08:00,2016-12-27T23:36:06.0000000-08:00,Meh,1

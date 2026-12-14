@@ -1,4 +1,4 @@
-Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,Numposts
+Title,Platform,Type,Fullreleaseyear,Yearssincefullrelease,Firstposted,Lastposted,Rating,Numposts
 "Dave the Diver",PC,Main Game,2023,1,2024-01-14T23:54:29.5546599-08:00,2024-01-14T23:54:29.5546599-08:00,Good,1
 "Uncharted 4: A Thief's End - Remastered",PC,Remaster,2022,2,2024-01-28T12:32:32.3568247-08:00,2024-01-28T12:32:32.3568247-08:00,Awesome,1
 "Uncharted: The Lost Legacy - Remastered",PC,Remaster,2022,2,2024-01-28T12:32:32.3568247-08:00,2024-01-28T12:32:32.3568247-08:00,Awesome,1
@@ -13,10 +13,10 @@ Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,
 "Voxelgram: DLC #1 (Linux, PC)",PC,DLC,2024,0,2024-07-28T08:20:09.0046735-07:00,2024-07-28T08:20:09.0046735-07:00,Awesome,1
 "Horizon Forbidden West",PC,Main Game,2022,2,2024-08-04T17:13:24.4732595-07:00,2024-08-04T17:13:24.4732595-07:00,Awesome,1
 "Horizon Forbidden West: Burning Shores",PC,Expansion,2023,1,2024-08-04T17:13:24.4732595-07:00,2024-08-04T17:13:24.4732595-07:00,Awesome,1
-"Palworld",PC,Main Game,2026,-2,2024-08-25T12:42:21.0304559-07:00,2024-08-25T12:42:21.0304559-07:00,Good,1
+"Palworld",PC,Main Game,2026,N/A,2024-08-25T12:42:21.0304559-07:00,2024-08-25T12:42:21.0304559-07:00,Good,1
 "Tactical Breach Wizards",PC,Main Game,2024,0,2024-09-07T15:13:48.1665504-07:00,2024-09-07T15:13:48.1665504-07:00,N/A,1
 "Baldur's Gate III",PC,Main Game,2023,1,2024-09-07T20:24:02.1223536-07:00,2024-11-16T23:31:08.3838740-08:00,Awesome,2
-"Stormgate",PC,Main Game,2025,-1,2024-09-13T11:06:04.8926014-07:00,2024-09-13T11:06:04.8926014-07:00,N/A,1
+"Stormgate",PC,Main Game,2025,N/A,2024-09-13T11:06:04.8926014-07:00,2024-09-13T11:06:04.8926014-07:00,N/A,1
 "NieR:Automata",PC,Main Game,2017,7,2024-09-15T15:57:17.6387511-07:00,2024-09-15T15:57:17.6387511-07:00,Meh,1
 "Castlevania: Circle of the Moon (2021)",PC,Port,2021,3,2024-09-29T12:44:14.6885146-07:00,2024-09-29T12:44:14.6885146-07:00,N/A,1
 "Castlevania: Harmony of Dissonance (2021)",PC,Port,2021,3,2024-09-29T12:44:14.6885146-07:00,2024-09-29T12:44:14.6885146-07:00,N/A,1

@@ -1,4 +1,4 @@
-Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,Numposts
+Title,Platform,Type,Fullreleaseyear,Yearssincefullrelease,Firstposted,Lastposted,Rating,Numposts
 "Snake Pass",PC,Main Game,2017,3,2020-01-02T21:29:51.0000000-08:00,2020-01-02T21:29:51.0000000-08:00,Meh,1
 "Pinstripe",PC,Main Game,2017,3,2020-01-10T19:38:01.0000000-08:00,2020-01-10T19:38:01.0000000-08:00,Bad,1
 "VVVVVV",PC,Main Game,2010,10,2020-01-10T23:35:39.0000000-08:00,2020-01-10T23:35:39.0000000-08:00,Good,1
@@ -52,10 +52,10 @@ Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,
 "Batman: Arkham City",PC,Main Game,2011,9,2020-06-12T10:56:52.0000000-07:00,2020-06-12T10:56:52.0000000-07:00,Awesome,1
 "Batman: Arkham City - Harley Quinn's Revenge",PC,Expansion,2012,8,2020-06-13T09:31:48.0000000-07:00,2020-06-13T09:31:48.0000000-07:00,Good,1
 "Batman: Arkham Knight",PC,Main Game,2015,5,2020-06-17T22:31:09.0000000-07:00,2020-06-17T22:31:09.0000000-07:00,Awesome,1
-"Toodee and Topdee",PC,Remake,2021,-1,2020-06-19T10:36:01.0000000-07:00,2020-06-19T10:36:01.0000000-07:00,N/A,1
+"Toodee and Topdee",PC,Remake,2021,N/A,2020-06-19T10:36:01.0000000-07:00,2020-06-19T10:36:01.0000000-07:00,N/A,1
 "The Dungeon of Naheulbeuk: The Amulet of Chaos",PC,Main Game,2020,0,2020-06-19T11:49:00.0000000-07:00,2020-06-19T11:49:00.0000000-07:00,N/A,1
-"Patrick's Parabox",PC,Main Game,2022,-2,2020-06-19T13:49:53.0000000-07:00,2020-06-19T13:49:53.0000000-07:00,N/A,1
-"Midnight Protocol",PC,Main Game,2021,-1,2020-06-21T09:37:18.0000000-07:00,2020-06-21T09:37:18.0000000-07:00,N/A,1
+"Patrick's Parabox",PC,Main Game,2022,N/A,2020-06-19T13:49:53.0000000-07:00,2020-06-19T13:49:53.0000000-07:00,N/A,1
+"Midnight Protocol",PC,Main Game,2021,N/A,2020-06-21T09:37:18.0000000-07:00,2020-06-21T09:37:18.0000000-07:00,N/A,1
 "Batman: Arkham Knight - A Matter of Family",PC,DLC,2015,5,2020-06-21T22:17:56.0000000-07:00,2020-06-21T22:17:56.0000000-07:00,Meh,1
 "Batman: Arkham Knight - Season of Infamy: Most Wanted Expansion",PC,Expansion,2015,5,2020-06-21T22:47:46.0000000-07:00,2020-06-21T22:47:46.0000000-07:00,Good,1
 "Ibb & Obb",PC,Main Game,2013,7,2020-06-22T23:06:50.0000000-07:00,2020-06-22T23:06:50.0000000-07:00,Good,1

@@ -1,4 +1,4 @@
-Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,Numposts
+Title,Platform,Type,Fullreleaseyear,Yearssincefullrelease,Firstposted,Lastposted,Rating,Numposts
 "Hexcells",PC,Main Game,2013,4,2017-01-14T12:18:51.0000000-08:00,2017-01-14T12:18:51.0000000-08:00,Meh,1
 "Hexcells Plus",PC,Standalone Expansion,2013,4,2017-01-14T12:18:55.0000000-08:00,2017-01-14T12:18:55.0000000-08:00,Good,1
 "Hexcells Infinite",PC,Main Game,2014,3,2017-01-14T12:18:58.0000000-08:00,2017-01-14T12:18:58.0000000-08:00,Good,1
@@ -27,7 +27,7 @@ Title,Platform,Type,Releaseyear,Yearssincerelease,Firstposted,Lastposted,Rating,
 "Great Permutator",PC,Main Game,2013,4,2017-05-29T09:36:19.0000000-07:00,2017-05-29T09:36:19.0000000-07:00,Bad,1
 "Infinifactory",PC,Main Game,2015,2,2017-05-29T14:10:10.0000000-07:00,2017-12-03T12:34:18.0000000-08:00,Awesome,5
 "BioShock 2 Remastered",PC,Remaster,2016,1,2017-06-11T13:52:27.0000000-07:00,2017-06-17T09:00:27.0000000-07:00,Good,2
-"Book of Demons",PC,Main Game,2018,-1,2017-06-11T13:52:32.0000000-07:00,2017-06-11T13:52:32.0000000-07:00,Meh,1
+"Book of Demons",PC,Main Game,2018,N/A,2017-06-11T13:52:32.0000000-07:00,2017-06-11T13:52:32.0000000-07:00,Meh,1
 "BioShock 2: Minerva's Den Remastered",PC,DLC,2016,1,2017-06-19T20:59:01.0000000-07:00,2017-06-19T20:59:01.0000000-07:00,Meh,1
 "BioShock Infinite",PC,Main Game,2013,4,2017-06-19T21:24:09.0000000-07:00,2017-06-25T12:26:43.0000000-07:00,Meh,2
 "InfiniPicross",PC,Main Game,2017,0,2017-06-25T12:26:55.0000000-07:00,2017-06-25T12:26:55.0000000-07:00,Good,1
