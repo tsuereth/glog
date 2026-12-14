@@ -47,6 +47,18 @@
       2
     ],
     "ports": [],
+    "release_dates": [
+      719889,
+      363424,
+      148103,
+      127560,
+      127597,
+      127600,
+      127601,
+      127594,
+      127593,
+      127599
+    ],
     "remakes": [],
     "remasters": [],
     "standalone_expansions": [],
@@ -99,6 +111,7 @@
     "parent_game": -1,
     "platforms": [
       48,
+      34,
       6,
       39,
       14,
@@ -110,6 +123,15 @@
       3
     ],
     "ports": [],
+    "release_dates": [
+      622493,
+      177714,
+      177865,
+      176609,
+      177864,
+      831806,
+      889322
+    ],
     "remakes": [],
     "remasters": [],
     "standalone_expansions": [],

@@ -16,6 +16,8 @@ namespace GlogGenerator.IgdbApi
         public List<IgdbKeyword> Keywords { get; set; }
         public List<IgdbPlatform> Platforms { get; set; }
         public List<IgdbPlayerPerspective> PlayerPerspectives { get; set; }
+        public List<IgdbReleaseDate> ReleaseDates { get; set; }
+        public List<IgdbReleaseDateStatus> ReleaseDateStatuses { get; set; }
         public List<IgdbTheme> Themes { get; set; }
     }
 }
