@@ -1,7 +1,7 @@
 +++
 date = "2022-07-10T13:39:20-07:00"
 title = "In space, no one can hear your nostalgic sighs"
-category = [ "Video Game Theory" ]
+category = [ "Playing A Game", "Video Game Theory" ]
 game = [ "Rebel Galaxy Outlaw" ]
 platform = [ "PC" ]
 +++

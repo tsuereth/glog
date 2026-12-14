@@ -378,7 +378,7 @@ rating = []
 
                     // TODO: encapsulated CSV serializer!
                     var reportTextBuilder = new StringBuilder();
-                    reportTextBuilder.AppendLine("Title,Platform,Type,Firstposted,Lastposted,Rating,Numposts");
+                    reportTextBuilder.AppendLine("Title,Platform,Type,Fullreleaseyear,Yearssincefullrelease,Firstposted,Lastposted,Rating,Numposts");
                     foreach (var reportStat in reportStats)
                     {
                         reportTextBuilder.Append("\"");
@@ -387,6 +387,10 @@ rating = []
                         reportTextBuilder.Append(reportStat.Platform);
                         reportTextBuilder.Append(",");
                         reportTextBuilder.Append(reportStat.Type);
+                        reportTextBuilder.Append(",");
+                        reportTextBuilder.Append(reportStat.FullReleaseYear.HasValue ? reportStat.FullReleaseYear : "N/A");
+                        reportTextBuilder.Append(",");
+                        reportTextBuilder.Append(reportStat.YearsSinceFullRelease.HasValue ? reportStat.YearsSinceFullRelease : "N/A");
                         reportTextBuilder.Append(",");
                         reportTextBuilder.Append(reportStat.FirstPosted?.ToString("o"));
                         reportTextBuilder.Append(",");

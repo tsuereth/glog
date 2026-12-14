@@ -12,6 +12,8 @@ namespace GlogGenerator.Data
 
         public string GameType { get; set; } = null;
 
+        public int? ReleaseYear { get; set; } = null;
+
         public string IgdbUrl { get; set; }
 
         public HashSet<string> LinkedPostIds { get; set; } = new HashSet<string>();
@@ -246,6 +248,15 @@ namespace GlogGenerator.Data
             }
 
             this.TryAddTagMetadataReferenceId<IgdbGameType>(igdbCache, igdbGame.GameTypeId);
+
+            if (!igdbCache.GetGameIsPreRelease(igdbGame.Id))
+            {
+                var releaseDate = igdbGame.GetFirstReleaseDate();
+                if (releaseDate.HasValue)
+                {
+                    this.ReleaseYear = releaseDate.Value.Year;
+                }
+            }
 
             if (!string.IsNullOrEmpty(igdbGame.Url))
             {
