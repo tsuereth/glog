@@ -1,0 +1,186 @@
+[
+  {
+    "date": 1510272000,
+    "game": 36597,
+    "human": "Nov 10, 2017",
+    "id": 127560,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1502150400,
+    "game": 36597,
+    "human": "Aug 08, 2017",
+    "id": 127593,
+    "platform": 6,
+    "status": -1
+  },
+  {
+    "date": 1502150400,
+    "game": 36597,
+    "human": "Aug 08, 2017",
+    "id": 127594,
+    "platform": 14,
+    "status": -1
+  },
+  {
+    "date": 1510185600,
+    "game": 36597,
+    "human": "Nov 09, 2017",
+    "id": 127597,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1510272000,
+    "game": 36597,
+    "human": "Nov 10, 2017",
+    "id": 127599,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1510272000,
+    "game": 36597,
+    "human": "Nov 10, 2017",
+    "id": 127600,
+    "platform": 48,
+    "status": -1
+  },
+  {
+    "date": 1510617600,
+    "game": 36597,
+    "human": "Nov 14, 2017",
+    "id": 127601,
+    "platform": 48,
+    "status": -1
+  },
+  {
+    "date": 1502236800,
+    "game": 36597,
+    "human": "Aug 09, 2017",
+    "id": 148103,
+    "platform": 39,
+    "status": -1
+  },
+  {
+    "date": 1568851200,
+    "game": 101869,
+    "human": "Sep 19, 2019",
+    "id": 176609,
+    "platform": 39,
+    "status": -1
+  },
+  {
+    "date": 1571875200,
+    "game": 101869,
+    "human": "Oct 24, 2019",
+    "id": 177714,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1571875200,
+    "game": 101869,
+    "human": "Oct 24, 2019",
+    "id": 177864,
+    "platform": 49,
+    "status": -1
+  },
+  {
+    "date": 1571875200,
+    "game": 101869,
+    "human": "Oct 24, 2019",
+    "id": 177865,
+    "platform": 48,
+    "status": -1
+  },
+  {
+    "date": 1596153600,
+    "game": 129999,
+    "human": "Jul 31, 2020",
+    "id": 196644,
+    "platform": 48,
+    "status": -1
+  },
+  {
+    "date": 1596153600,
+    "game": 129999,
+    "human": "Jul 31, 2020",
+    "id": 196645,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1596153600,
+    "game": 129999,
+    "human": "Jul 31, 2020",
+    "id": 196646,
+    "platform": 48,
+    "status": -1
+  },
+  {
+    "date": 1596153600,
+    "game": 129999,
+    "human": "Jul 31, 2020",
+    "id": 196647,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1505174400,
+    "game": 36597,
+    "human": "Sep 12, 2017",
+    "id": 363424,
+    "platform": 34,
+    "status": -1
+  },
+  {
+    "date": 1569283200,
+    "game": 101869,
+    "human": "Sep 24, 2019",
+    "id": 622493,
+    "platform": 6,
+    "status": 6
+  },
+  {
+    "date": 1723075200,
+    "game": 313223,
+    "human": "Aug 08, 2024",
+    "id": 627516,
+    "platform": 130,
+    "status": -1
+  },
+  {
+    "date": 1608854400,
+    "game": 36597,
+    "human": "Dec 25, 2020",
+    "id": 719889,
+    "platform": 3,
+    "status": -1
+  },
+  {
+    "date": 1568851200,
+    "game": 101869,
+    "human": "Sep 19, 2019",
+    "id": 831806,
+    "platform": 14,
+    "status": -1
+  },
+  {
+    "date": 1772409600,
+    "game": 101869,
+    "human": "Mar 02, 2026",
+    "id": 889322,
+    "platform": 34,
+    "status": 6
+  },
+  {
+    "date": 1723075200,
+    "game": 313223,
+    "human": "Aug 08, 2024",
+    "id": 890758,
+    "platform": 6,
+    "status": -1
+  }
+]
