@@ -16,7 +16,6 @@ permalink = "/backlog"
 * <game:Ghost of Yotei> (<platform:PS5>)
 * <game:Grand Theft Auto VI> (<platform:PC>)
 * <game:Hollow Knight: Silksong> (<platform:PC>)
-* <game:Hyrule Warriors: Age of Calamity> (<platform:Switch>)
 * <game:Indiana Jones and the Great Circle> (<platform:PC>)
 * <game:The Last of Us Part I> (<platform:PC>)
 * <game:The Last of Us Part II Remastered> (<platform:PC>)

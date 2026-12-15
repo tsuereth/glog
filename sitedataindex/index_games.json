@@ -5237,6 +5237,11 @@
     ],
     "nameAppendReleasePlatforms": true
   },
+  "Resident Evil 3: Nemesis": {
+    "igdbEntityId": 966,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Resident Evil 3: Nemesis"
+  },
   "Resident Evil 4": {
     "igdbEntityId": 145191,
     "igdbEntityType": "IgdbGame",
