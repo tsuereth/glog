@@ -1424,13 +1424,6 @@
       "igdbMetadataName": "BioWare"
     }
   ],
-  "BioWare Austin": [
-    {
-      "igdbEntityId": 3845,
-      "igdbEntityType": "IgdbCompany",
-      "igdbMetadataName": "BioWare Austin"
-    }
-  ],
   "BioWare Edmonton": [
     {
       "igdbEntityId": 222,
@@ -1750,6 +1743,13 @@
       "igdbEntityId": 612,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "Brighter Minds"
+    }
+  ],
+  "Broadsword Interactive": [
+    {
+      "igdbEntityId": 8029,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Broadsword Interactive"
     }
   ],
   "Brøderbund Software": [
