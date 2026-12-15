@@ -305,6 +305,13 @@
       "igdbMetadataName": "ACE Team"
     }
   ],
+  "Acer TWP": [
+    {
+      "igdbEntityId": 37694,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Acer TWP"
+    }
+  ],
   "Acke Hallgren": [
     {
       "igdbEntityId": 20899,
@@ -481,6 +488,13 @@
       "igdbEntityId": 77162,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "ak tronic Software & Services"
+    }
+  ],
+  "Akella": [
+    {
+      "igdbEntityId": 1363,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Akella"
     }
   ],
   "Aksys Games": [
@@ -5398,6 +5412,13 @@
       "igdbEntityId": 11238,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "Hexecutable"
+    }
+  ],
+  "HI Corporation": [
+    {
+      "igdbEntityId": 60154,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "HI Corporation"
     }
   ],
   "High Moon Studios": [
