@@ -285,6 +285,11 @@
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Ark: Survival Ascended"
   },
+  "Ark: Survival Evolved": {
+    "igdbEntityId": 10239,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Ark: Survival Evolved"
+  },
   "Assassin's Creed": {
     "igdbEntityId": 128,
     "igdbEntityType": "IgdbGame",

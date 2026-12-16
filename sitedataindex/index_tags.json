@@ -5903,6 +5903,13 @@
       "igdbMetadataName": "Insomniac Games"
     }
   ],
+  "Instinct Games": [
+    {
+      "igdbEntityId": 6068,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Instinct Games"
+    }
+  ],
   "Intelligent Systems": [
     {
       "igdbEntityId": 25077,
@@ -10816,6 +10823,20 @@
       "igdbEntityId": 7069,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "Smudged Cat Games"
+    }
+  ],
+  "Snail Games": [
+    {
+      "igdbEntityId": 912,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Snail Games"
+    }
+  ],
+  "Snail Games USA": [
+    {
+      "igdbEntityId": 30561,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Snail Games USA"
     }
   ],
   "Snapbreak": [
