@@ -2634,6 +2634,13 @@
       "igdbMetadataName": "Crazy Taxi"
     }
   ],
+  "Creatures Inc.": [
+    {
+      "igdbEntityId": 1393,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Creatures Inc."
+    }
+  ],
   "Criterion Games": [
     {
       "igdbEntityId": 347,
@@ -3922,13 +3929,6 @@
       "igdbEntityId": 1,
       "igdbEntityType": "IgdbCompany",
       "igdbMetadataName": "Electronic Arts"
-    }
-  ],
-  "Electronic Arts, Inc.": [
-    {
-      "igdbEntityId": 28050,
-      "igdbEntityType": "IgdbCompany",
-      "igdbMetadataName": "Electronic Arts, Inc."
     }
   ],
   "Elixir Studios": [
@@ -11212,11 +11212,6 @@
     }
   ],
   "Spider-Man": [
-    {
-      "igdbEntityId": 108,
-      "igdbEntityType": "IgdbCollection",
-      "igdbMetadataName": "Spider-Man"
-    },
     {
       "igdbEntityId": 151,
       "igdbEntityType": "IgdbFranchise",
