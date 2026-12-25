@@ -33,10 +33,10 @@
 
   <ItemGroup>
     <PackageReference Include="DiffPlex" Version="1.9.0" />
-    <PackageReference Include="Markdig" Version="1.6.0" />
+    <PackageReference Include="Markdig" Version="1.8.0" />
     <PackageReference Include="Mono.Options" Version="6.12.0.148" />
     <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-    <PackageReference Include="Scriban" Version="7.6.1" />
+    <PackageReference Include="Scriban" Version="7.7.0" />
     <PackageReference Include="Tommy" Version="3.1.2" />
   </ItemGroup>
 
