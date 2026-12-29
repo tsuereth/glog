@@ -6984,6 +6984,13 @@
       "igdbMetadataName": "Mana"
     }
   ],
+  "Mani": [
+    {
+      "igdbEntityId": 35928,
+      "igdbEntityType": "IgdbCompany",
+      "igdbMetadataName": "Mani"
+    }
+  ],
   "Maniac Mansion": [
     {
       "igdbEntityId": 79,
