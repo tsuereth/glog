@@ -2949,6 +2949,21 @@
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Hyrule Warriors: Age of Calamity"
   },
+  "Hyrule Warriors: Age of Calamity - Definitive Edition": {
+    "igdbEntityId": 417167,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Hyrule Warriors: Age of Calamity - Definitive Edition"
+  },
+  "Hyrule Warriors: Age of Calamity - Wave 1: Pulse of the Ancients": {
+    "igdbEntityId": 184509,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Hyrule Warriors: Age of Calamity - Wave 1: Pulse of the Ancients"
+  },
+  "Hyrule Warriors: Age of Calamity - Wave 2: Guardian of Remembrance": {
+    "igdbEntityId": 184510,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Hyrule Warriors: Age of Calamity - Wave 2: Guardian of Remembrance"
+  },
   "Hyrule Warriors: Age of Imprisonment": {
     "igdbEntityId": 338085,
     "igdbEntityType": "IgdbGame",
