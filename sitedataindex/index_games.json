@@ -4076,6 +4076,11 @@
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Metroid Prime: Trilogy"
   },
+  "Metroid Ravenous": {
+    "igdbEntityId": 408719,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Metroid Ravenous"
+  },
   "Metroid: Other M": {
     "igdbEntityId": 1113,
     "igdbEntityType": "IgdbGame",
