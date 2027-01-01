@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.Collections.Immutable;
 using System.Globalization;
 using System.IO;
@@ -18,6 +19,11 @@ namespace GlogGenerator.MarkdownExtensions
 {
     public class FencedDataBlockHtmlRenderer : HtmlObjectRenderer<FencedDataBlock>
     {
+        private static readonly List<KeyValuePair<string, string>> defaultChartOptions = new()
+        {
+            new("chartArea", "{\"width\":\"100%\"}"),
+        };
+
         private readonly ISiteDataIndex siteDataIndex;
         private readonly HtmlRendererContext htmlRendererContext;
 
@@ -64,7 +70,13 @@ namespace GlogGenerator.MarkdownExtensions
                     chartType = "BarChart";
                 }
 
-                var chartOptionsPairs = namedArgs.Where(kv => !kv.Key.Equals("datafile", StringComparison.OrdinalIgnoreCase) && !kv.Key.Equals("type", StringComparison.OrdinalIgnoreCase));
+                // Start with a set of default options, and add the block's arguments
+                // (excluding the "datafile" and "type" arguments already handled above).
+                // If this chart's arguments specify the same option name as a default,
+                // rendered output will simply overwrite that default.
+                var chartOptionsPairs = defaultChartOptions.Concat(namedArgs)
+                    .Where(kv => !kv.Key.Equals("datafile", StringComparison.OrdinalIgnoreCase) && !kv.Key.Equals("type", StringComparison.OrdinalIgnoreCase));
+
                 var chartOptionsTextBuilder = new StringBuilder();
                 foreach (var chartOptionsPair in chartOptionsPairs.ToImmutableSortedDictionary())
                 {
