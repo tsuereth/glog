@@ -4076,6 +4076,11 @@
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Metroid Prime: Trilogy"
   },
+  "Metroid Ravenous": {
+    "igdbEntityId": 408719,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Metroid Ravenous"
+  },
   "Metroid: Other M": {
     "igdbEntityId": 1113,
     "igdbEntityType": "IgdbGame",
@@ -7956,6 +7961,11 @@
     "igdbEntityId": 421057,
     "igdbEntityType": "IgdbGame",
     "igdbGameName": "Zero Parades: Director's Cut"
+  },
+  "Zero Parades: For Dead Spies": {
+    "igdbEntityId": 361880,
+    "igdbEntityType": "IgdbGame",
+    "igdbGameName": "Zero Parades: For Dead Spies"
   },
   "Zigfrak": {
     "igdbEntityId": 16771,
